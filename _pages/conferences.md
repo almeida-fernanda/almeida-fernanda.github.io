@@ -16,7 +16,8 @@ nav_order: 5
 
 - **Environmental Economics Brownbag Seminar**<br>
   ZEW and Universities of Mannheim and Heidelberg
-- **9th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**
+- **9th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
+  Heidelberg, Germany
 - **2nd Berlin PhD Conference in Economics – Applied Microeconomics**<br>
   Berlin, Germany
 - **Beyond Basic Questions Workshop**<br>
