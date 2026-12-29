@@ -15,22 +15,22 @@ nav_order: 5
 ## 2026
 
 - **Environmental Economics Brownbag Seminar**<br>
-  ZEW and Universities of Mannheim and Heidelberg
+  ZEW and Universities of Mannheim and Heidelberg, Heidelberg, Germany (December 17)
 - **9th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
-  Heidelberg, Germany
+  Heidelberg, Germany (November 20)
 - **2nd Berlin PhD Conference in Economics – Applied Microeconomics**<br>
-  Berlin, Germany
+  Berlin, Germany (July 6–8)
 - **Beyond Basic Questions Workshop**<br>
-  Marburg, Germany
+  Marburg, Germany (July 2–4)
 - **53rd Meeting of the European Public Choice Society**<br>
-  Madrid, Spain
+  Madrid, Spain (March 23–25)
 
 ## 2025
 
 - **8th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
   Stuttgart, Germany
 - **Workshop on Ibero-American Development**<br>
-  Göttingen, Germany
+  Göttingen, Germany (September 24–25)
 - **Beyond Basic Questions Workshop**<br>
   Regensburg, Germany
 
