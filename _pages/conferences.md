@@ -28,20 +28,20 @@ nav_order: 5
 ## 2025
 
 - **8th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
-  Stuttgart, Germany
+  Stuttgart, Germany (October 24)
 - **Workshop on Ibero-American Development**<br>
   Göttingen, Germany (September 24–25)
 - **Beyond Basic Questions Workshop**<br>
-  Regensburg, Germany
+  Regensburg, Germany (June 20–21)
 
 ## 2024
 
 - **7th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
-  Mannheim, Germany
+  Mannheim, Germany (October 29)
 - **Beyond Basic Questions Workshop**<br>
-  Groningen, Netherlands
+  Groningen, Netherlands (July 11–14)
 
 ## 2023
 
 - **6th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
-  Frankfurt, Germany
+  Frankfurt, Germany (November 3)
