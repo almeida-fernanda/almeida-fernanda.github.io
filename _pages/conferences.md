@@ -35,10 +35,12 @@ nav_order: 5
 
 ## 2024
 
-- **7th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**
+- **7th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
+  Mannheim, Germany
 - **Beyond Basic Questions Workshop**<br>
   Groningen, Netherlands
 
 ## 2023
 
-- **6th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**
+- **6th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
+  Frankfurt, Germany
