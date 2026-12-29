@@ -27,7 +27,8 @@ nav_order: 5
 
 ## 2025
 
-- **8th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**
+- **8th FHM+ (Frankfurt, Heidelberg, Mannheim) Development Economics Workshop**<br>
+  Stuttgart, Germany
 - **Workshop on Ibero-American Development**<br>
   Göttingen, Germany
 - **Beyond Basic Questions Workshop**<br>
