@@ -465,6 +465,13 @@ ninja.data = [{
           window.open("https://www.linkedin.com/in/fernanda-almeida-606912a2# your LinkedIn user name", "_blank");
         },
       },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0009-0005-2708-5408", "_blank");
+        },
+      },{
         id: 'social-work',
         title: 'Work',
         section: 'Socials',
